@@ -1,0 +1,84 @@
+/* Styles for the slide stage. Shared by the editor, the preview and the
+   video renderer, so keep this file free of editor-only rules. */
+
+.sf-slide {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  font-family: 'Inter Variable', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: geometricPrecision;
+}
+
+.sf-bg,
+.sf-layer,
+.sf-fill {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.sf-bg {
+  overflow: hidden;
+}
+
+.sf-el {
+  position: absolute;
+  transform-origin: 50% 50%;
+}
+
+.sf-text {
+  overflow: visible;
+}
+
+.sf-placeholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  border: 3px dashed;
+  border-radius: inherit;
+  opacity: 0.55;
+  font-size: 30px;
+  font-weight: 500;
+  background: rgba(127, 127, 127, 0.08);
+}
+
+body.render-mode {
+  margin: 0;
+  overflow: hidden;
+  background: #000;
+}
+
+/* Code highlighting, tuned for the dark code window */
+.sf-code .hljs-keyword,
+.sf-code .hljs-built_in,
+.sf-code .hljs-selector-tag { color: #c792ea; }
+.sf-code .hljs-string,
+.sf-code .hljs-template-variable,
+.sf-code .hljs-addition { color: #c3e88d; }
+.sf-code .hljs-number,
+.sf-code .hljs-literal { color: #f78c6c; }
+.sf-code .hljs-comment,
+.sf-code .hljs-quote { color: #69708f; font-style: italic; }
+.sf-code .hljs-title,
+.sf-code .hljs-title.function_,
+.sf-code .hljs-section { color: #82aaff; }
+.sf-code .hljs-title.class_,
+.sf-code .hljs-type { color: #ffcb6b; }
+.sf-code .hljs-attr,
+.sf-code .hljs-attribute,
+.sf-code .hljs-property { color: #89ddff; }
+.sf-code .hljs-variable,
+.sf-code .hljs-params { color: #eeffff; }
+.sf-code .hljs-meta,
+.sf-code .hljs-symbol { color: #ff9cac; }
+.sf-code .hljs-subst { color: #e6e9f5; }
+.sf-code .hljs-tag,
+.sf-code .hljs-name { color: #f07178; }
+.sf-code .hljs-deletion { color: #ff5370; }
+.sf-code .sf-caret { color: #82aaff; }

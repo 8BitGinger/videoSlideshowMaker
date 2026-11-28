@@ -134,3 +134,12 @@ dist
 .yarn/build-state.yml
 .yarn/install-state.gz
 .pnp.*
+
+# SlideForge build output
+out/
+dist/
+exports/
+
+# Bundled downloads (fetched by scripts/fetch-piper.mjs)
+resources/piper/
+release/
